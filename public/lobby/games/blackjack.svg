@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" fill="none">
+  <defs>
+    <linearGradient id="bj-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c1917"/>
+      <stop offset="100%" stop-color="#0c0a09"/>
+    </linearGradient>
+    <linearGradient id="bj-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fecaca"/>
+      <stop offset="100%" stop-color="#f87171"/>
+    </linearGradient>
+    <linearGradient id="bj-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="140" fill="url(#bj-bg)"/>
+  <ellipse cx="120" cy="118" rx="88" ry="11" fill="#020617" opacity="0.4"/>
+  <g transform="translate(78, 78) rotate(-14)">
+    <rect x="-26" y="-40" width="52" height="80" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="-18" y="-32" width="36" height="48" rx="4" fill="url(#bj-red)"/>
+    <path d="M-6-8c0-6 4-10 10-10s10 4 10 10-4 14-10 22-10 16-10 22z" fill="#dc2626"/>
+    <path d="M-6-8c0 6 4 10 10 10s10-4 10-10" stroke="#991b1b" stroke-width="1.5" fill="none"/>
+  </g>
+  <g transform="translate(162, 78) rotate(11)">
+    <rect x="-26" y="-40" width="52" height="80" rx="8" fill="url(#bj-dark)" stroke="#475569" stroke-width="2"/>
+    <path d="M0-18 L8-6 L-8-6 Z" fill="#e2e8f0"/>
+    <rect x="-10" y="4" width="20" height="24" rx="2" fill="#94a3b8"/>
+  </g>
+  <path d="M118 22 L122 32 L132 28 L126 38 L130 48 L118 42 L106 48 L110 38 L104 28 L114 32 Z" fill="#fbbf24" stroke="#d97706" stroke-width="1"/>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <defs>
+    <linearGradient id="bh-bg" x1="80" y1="0" x2="320" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0c1220"/>
+    </linearGradient>
+    <linearGradient id="bh-glow" x1="200" y1="40" x2="200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.35"/>
+      <stop offset="45%" stop-color="#22c55e" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bh-phone" x1="158" y1="48" x2="258" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="bh-screen" x1="168" y1="72" x2="248" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="bh-bar" x1="176" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <filter id="bh-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="238" rx="140" ry="14" fill="#020617" opacity="0.55"/>
+  <rect width="400" height="260" fill="url(#bh-bg)"/>
+  <circle cx="200" cy="120" r="118" fill="url(#bh-glow)" filter="url(#bh-soft)"/>
+  <g opacity="0.9">
+    <circle cx="72" cy="64" r="3" fill="#86efac"/>
+    <circle cx="88" cy="48" r="2" fill="#4ade80"/>
+    <circle cx="328" cy="72" r="2.5" fill="#6ee7b7"/>
+    <circle cx="344" cy="56" r="2" fill="#34d399"/>
+    <path d="M56 120l4-8 4 8-8 4 8 4-4 8-4-8-8-4 8-4z" fill="#22c55e" opacity="0.5"/>
+    <path d="M348 140l3-6 3 6-6 3 6 3-3 6-3-6-6-3 6-3z" fill="#4ade80" opacity="0.45"/>
+  </g>
+  <g transform="translate(0,4)">
+    <rect x="148" y="36" width="104" height="188" rx="18" fill="url(#bh-phone)" stroke="#334155" stroke-width="2"/>
+    <rect x="154" y="44" width="92" height="20" rx="6" fill="#020617" opacity="0.85"/>
+    <circle cx="200" cy="54" r="3" fill="#475569"/>
+    <rect x="160" y="72" width="80" height="140" rx="10" fill="url(#bh-screen)" stroke="#065f46" stroke-width="1"/>
+    <text x="200" y="98" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="0.06em">WELCOME BONUS</text>
+    <rect x="172" y="108" width="56" height="8" rx="4" fill="#064e3b"/>
+    <rect x="172" y="108" width="42" height="8" rx="4" fill="url(#bh-bar)"/>
+    <text x="200" y="138" text-anchor="middle" fill="#ecfdf5" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="800">100% MATCH</text>
+    <text x="200" y="158" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, Segoe UI, sans-serif" font-size="12" font-weight="600">up to $500</text>
+    <rect x="172" y="172" width="56" height="22" rx="6" fill="#22c55e"/>
+    <text x="200" y="188" text-anchor="middle" fill="#052e16" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="800">CLAIM</text>
+    <circle cx="200" cy="210" r="4" fill="#334155"/>
+  </g>
+  <g transform="translate(0,0)">
+    <ellipse cx="92" cy="168" rx="22" ry="8" fill="#fbbf24" opacity="0.35"/>
+    <circle cx="92" cy="152" r="18" fill="url(#bh-bar)" stroke="#fef08a" stroke-width="2"/>
+    <text x="92" y="158" text-anchor="middle" fill="#14532d" font-family="system-ui, Segoe UI, sans-serif" font-size="14" font-weight="900">$</text>
+  </g>
+  <g transform="translate(216,-8)">
+    <ellipse cx="92" cy="168" rx="22" ry="8" fill="#fbbf24" opacity="0.3"/>
+    <circle cx="92" cy="152" r="16" fill="#fde047" stroke="#eab308" stroke-width="2"/>
+    <text x="92" y="158" text-anchor="middle" fill="#713f12" font-family="system-ui, Segoe UI, sans-serif" font-size="13" font-weight="900">$</text>
+  </g>
+</svg>

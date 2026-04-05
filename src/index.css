@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+@import url("tailwindcss");
+@import url("./styles/games.css");
+
+:root {
+  --content-max: 1400px;
+  --bg: #12151e;
+  --nav: #0a0d14;
+  --s1: #1a1e2a;
+  --s2: #232a39;
+  --s3: #2f384c;
+  --s4: #3c4860;
+  --border: rgb(255 255 255 / 7%);
+  --border2: rgb(255 255 255 / 13%);
+  --text: #f0f4f8;
+  --text2: #cbd5e1;
+  --muted: #64748b;
+  --muted2: #94a3b8;
+  --green: #74f5b5;
+  --green2: #4de898;
+  --green-dim: rgb(116 245 181 / 10%);
+  --green-border: rgb(116 245 181 / 20%);
+  --green-glow: rgb(116 245 181 / 15%);
+  --red: #f87171;
+  --red-dim: rgb(248 113 113 / 10%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  min-height: 100vh;
+}
+
+.ico {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}

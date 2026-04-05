@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" fill="none">
+  <defs>
+    <linearGradient id="cr-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="cr-rocket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="cr-trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="140" fill="url(#cr-sky)"/>
+  <ellipse cx="120" cy="122" rx="92" ry="12" fill="#020617" opacity="0.5"/>
+  <path d="M32 118 Q120 28 208 118" stroke="url(#cr-trail)" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.85"/>
+  <path d="M32 118 Q120 32 200 108" stroke="#fed7aa" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.35"/>
+  <g transform="translate(168, 44) rotate(52)">
+    <path d="M0 0 L14 36 L-14 36 Z" fill="url(#cr-rocket)" stroke="#fff7ed" stroke-width="1.5" stroke-linejoin="round"/>
+    <ellipse cx="0" cy="38" rx="10" ry="14" fill="#f97316" opacity="0.55"/>
+    <ellipse cx="0" cy="38" rx="6" ry="10" fill="#fdba74"/>
+    <circle cx="0" cy="10" r="5" fill="#fef3c7" stroke="#fff" stroke-width="1.2"/>
+  </g>
+  <circle cx="52" cy="36" r="2" fill="#fff" opacity="0.5"/>
+  <circle cx="78" cy="24" r="1.5" fill="#fff" opacity="0.35"/>
+  <circle cx="190" cy="30" r="1.5" fill="#fff" opacity="0.4"/>
+</svg>
